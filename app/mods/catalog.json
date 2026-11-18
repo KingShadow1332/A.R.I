@@ -25,21 +25,22 @@
                                  ]
                  },
                  {
-                     "id":  "spiel-integration",
-                     "name":  "Spiel-Integration",
-                     "description":  "Spielmodus, Spiel-Tasten und Mausklicks per Sprache (z. B. Star Citizen), Routenplanung und Spiele-Editor.",
-                     "version":  "1.0.3",
-                     "icon":  "🎮",
-                     "zip":  "spiel-integration-1.0.3.zip",
-                     "sha256":  "768a4b014f8dc5f94c6660c79a20b101efbbc8d1ef2d10a67c4b876d93c6ecd1",
-                     "min_core":  76,
-                     "details":  [
-                                     "Spielmodus: A.R.I erkennt von selbst, welches deiner eingerichteten Spiele läuft (z. B. Star Citizen) und zeigt das oben in der Kopfzeile an.",
-                                     "Spielbefehle per Sprache: „Fahrwerk ausfahren“, „Waffe wechseln“ … – A.R.I drückt die dafür hinterlegten Tasten oder klickt an die gespeicherten Stellen. Das geht nur im Spielmodus, damit keine Tasten in falsche Fenster gehen.",
-                                     "Routenplanung: „Plane eine Route nach Area18“ öffnet die Sternenkarte, gibt das Ziel ein und bestätigt es.",
-                                     "Spiele-Editor: Unter Einstellungen › SPIELE legst du Spiele, Tasten und Mausklicks selbst an oder änderst sie.",
-                                     "Spart Leistung: Läuft ein Spiel, kann A.R.I automatisch auf Sparmodus schalten und sagt keine Benachrichtigungen an."
-                                 ]
+                     "id": "spiel-integration",
+                     "name": "Spiel-Integration",
+                     "description": "Spielmodus, Spiel-Tasten und Mausklicks per Sprache (z. B. Star Citizen), Routenplanung und Spiele-Editor.",
+                     "version": "1.1.0",
+                     "icon": "🎮",
+                     "zip": "spiel-integration-1.1.0.zip",
+                     "sha256": "55eaf3dee73fc07176997f3ec47a8be5ecb2b3b57cd94664c5c1da3b05a79423",
+                     "min_core": 106,
+                     "details": [
+                         "Spielmodus: A.R.I erkennt von selbst, welches deiner eingerichteten Spiele läuft (z. B. Star Citizen) und zeigt das oben in der Kopfzeile an.",
+                         "Spielbefehle per Sprache: „Fahrwerk ausfahren“, „Waffe wechseln“ … – A.R.I drückt die dafür hinterlegten Tasten oder klickt an die gespeicherten Stellen. Das geht nur im Spielmodus, damit keine Tasten in falsche Fenster gehen.",
+                         "Routenplanung: Läuft ein Spiel, bedeutet „Plane eine Route nach Area18“ immer die Route im Spiel (Sternenkarte öffnen, Ziel eingeben, bestätigen) – nicht Google Maps.",
+                         "Spiele-Editor: Unter Einstellungen › SPIELE legst du Spiele, Tasten und Mausklicks selbst an oder änderst sie.",
+                         "Spart Leistung: Läuft ein Spiel, kann A.R.I automatisch auf Sparmodus schalten und sagt keine Benachrichtigungen an.",
+                         "Anti-AFK: A.R.I drückt in zufälligen Abständen eine Taste (Standard: Leertaste, höchstens alle 5 Minuten), damit man nicht wegen Inaktivität rausfliegt. Taste, Maximalzeit und Haltedauer stellst du unter Einstellungen › SPIELE ein, eine Kachel zeigt den Countdown – oder per Sprache („Anti-AFK an“, „Anti-AFK maximal 3 Minuten“)."
+                     ]
                  },
                  {
                      "id": "automationen",
@@ -57,6 +58,25 @@
                          "Per Sprache anlegen: „Ari, wenn ich Steam starte, schalte den Spielmodus an.“ Auflisten und Löschen geht auch per Sprache.",
                          "Im Editor unter Einstellungen › AUTOMATIONEN: anlegen, ein- und ausschalten, mit TEST ausprobieren, löschen.",
                          "Sicher: Regeln dürfen nur harmlose Aktionen ausführen (keine Mails senden, keine Dateien löschen)."
+                     ]
+                 },
+                 {
+                     "id": "browser",
+                     "name": "Browser",
+                     "description": "A.R.I bedient dein Chrome: Seiten öffnen und lesen, klicken, tippen, Formulare ausfüllen, übersetzen und sich an deinen Verlauf erinnern.",
+                     "version": "1.0.2",
+                     "icon": "🌐",
+                     "zip": "browser-1.0.2.zip",
+                     "sha256": "7738f062676a5e1727ce3ad36adf342a8cb4660d6750db8492b403bb091e9bea",
+                     "min_core": 106,
+                     "details": [
+                         "A.R.I lädt die kleine Chrome-Erweiterung beim ersten Gebrauch selbst – du musst nichts einstellen.",
+                         "Er arbeitet nur in Tabs, die er selbst geöffnet hat (Tab-Gruppe „A.R.I“) und nie in neuen Fenstern; deinen aktuellen Tab nur, wenn du „auf dieser Seite“ sagst.",
+                         "Ein Rahmen und ein Hinweis in den Farben deines Designs zeigen, wo A.R.I gerade klickt oder tippt.",
+                         "Fremdsprachige Seiten übersetzt er dir ins Deutsche.",
+                         "Verlauf: „Was habe ich gestern gegoogelt?“ – A.R.I liest den Chrome-Verlauf der letzten 90 Tage, aber nur, wenn du es in den Einstellungen erlaubst (nur lokal).",
+                         "Sicherheit: In Passwort- und Zahlungsfelder tippt A.R.I nie; bei Kaufen, Bezahlen, Absenden und Löschen fragt er vorher nach.",
+                         "Zum Ausprobieren gibt es ein Testformular: http://127.0.0.1:5000/browser/testform"
                      ]
                  }
              ]
