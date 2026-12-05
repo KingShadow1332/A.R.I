@@ -27,16 +27,16 @@
                  {
                      "id": "spiel-integration",
                      "name": "Spiel-Integration",
-                     "description": "Spielmodus, Spiel-Tasten und Mausklicks per Sprache (z. B. Star Citizen), Routenplanung und Spiele-Editor.",
-                     "version": "1.1.0",
+                     "description": "Spielmodus, Spiel-Erkennung, Spiele-Editor und Anti-AFK; Sprachbefehle für andere Spiele (Star Citizen übernimmt der Mod „Star Citizen“).",
+                     "version": "1.2.0",
                      "icon": "🎮",
-                     "zip": "spiel-integration-1.1.0.zip",
-                     "sha256": "55eaf3dee73fc07176997f3ec47a8be5ecb2b3b57cd94664c5c1da3b05a79423",
-                     "min_core": 106,
+                     "zip": "spiel-integration-1.2.0.zip",
+                     "sha256": "3feb2abc6f2368564ef884c1ab90677f35a4240f4ed6609ac1fdc7d62113049f",
+                     "min_core": 107,
                      "details": [
                          "Spielmodus: A.R.I erkennt von selbst, welches deiner eingerichteten Spiele läuft (z. B. Star Citizen) und zeigt das oben in der Kopfzeile an.",
                          "Spielbefehle per Sprache: „Fahrwerk ausfahren“, „Waffe wechseln“ … – A.R.I drückt die dafür hinterlegten Tasten oder klickt an die gespeicherten Stellen. Das geht nur im Spielmodus, damit keine Tasten in falsche Fenster gehen.",
-                         "Routenplanung: Läuft ein Spiel, bedeutet „Plane eine Route nach Area18“ immer die Route im Spiel (Sternenkarte öffnen, Ziel eingeben, bestätigen) – nicht Google Maps.",
+                         "Star Citizen: Sprachbefehle und Routenplanung erledigt der Mod „Star Citizen“; ohne ihn funktionieren sie hier wie bisher (ohne Orts-Korrektur).",
                          "Spiele-Editor: Unter Einstellungen › SPIELE legst du Spiele, Tasten und Mausklicks selbst an oder änderst sie.",
                          "Spart Leistung: Läuft ein Spiel, kann A.R.I automatisch auf Sparmodus schalten und sagt keine Benachrichtigungen an.",
                          "Anti-AFK: A.R.I drückt in zufälligen Abständen eine Taste (Standard: Leertaste, höchstens alle 5 Minuten), damit man nicht wegen Inaktivität rausfliegt. Taste, Maximalzeit und Haltedauer stellst du unter Einstellungen › SPIELE ein, eine Kachel zeigt den Countdown – oder per Sprache („Anti-AFK an“, „Anti-AFK maximal 3 Minuten“)."
@@ -77,6 +77,26 @@
                          "Verlauf: „Was habe ich gestern gegoogelt?“ – A.R.I liest den Chrome-Verlauf der letzten 90 Tage, aber nur, wenn du es in den Einstellungen erlaubst (nur lokal).",
                          "Sicherheit: In Passwort- und Zahlungsfelder tippt A.R.I nie; bei Kaufen, Bezahlen, Absenden und Löschen fragt er vorher nach.",
                          "Zum Ausprobieren gibt es ein Testformular: http://127.0.0.1:5000/browser/testform"
+                     ]
+                 },
+                 {
+                     "id": "star-citizen",
+                     "name": "Star Citizen",
+                     "description": "Star Citizen: Sprachbefehle (Tasten, Mausklicks, Route) und eine Handelsseite mit Routen, Käufern, Waren, Läden, Items, Schiffen und Mining aus Community-Daten.",
+                     "version": "1.9.12",
+                     "icon": "🚀",
+                     "zip": "star-citizen-1.9.12.zip",
+                     "sha256": "7b27b7050d197bca305ce88154b10d58db106bb11e261c8b196f80e4dd3902c5",
+                     "min_core": 107,
+                     "details": [
+                         "Eigene Seite: Der Raketen-Knopf oben erscheint, sobald der Mod aktiviert ist.",
+                         "Handelsrouten mit bis zu fünf Fahrten, Rückweg-Suche und Filtern für Waren, Orte, Fraktionen und Containergröße; dazu Bester Käufer und Unterwegs.",
+                         "Daten: Warentabelle, Läden, Analyse, Item-Finder, Schiffsvergleich, Loadout-Werte und Mining-Raffinerien.",
+                         "Rohstoffe und Waren kannst du auf Deutsch oder Englisch schreiben und sprechen; angezeigt werden beide Namen.",
+                         "Verlässlichkeit: Jeder Preis wird mit dem Durchschnitt verglichen und nach Alter bewertet; verlässliche Preise stehen zuerst.",
+                         "Sprachbefehle: „Fahrwerk ausfahren“ oder „Plane eine Route nach Area18“ – gesendet wird nur, während Star Citizen läuft. Tasten unter „Tasten & Sprache“.",
+                         "Fragen per Sprache: „Beste Handelsroute mit meiner Cutlass“, „Wo verkaufe ich 50 SCU Gold?“, „Was kostet Laranite?“.",
+                         "Daten von UEX Corp und dem Star Citizen Wiki, lokal zwischengespeichert; Preise sind von Spielern gemeldet. Kosten und Dauer beim Raffinieren liefert die Quelle nicht."
                      ]
                  }
              ]
