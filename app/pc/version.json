@@ -1,9 +1,9 @@
 {
-    "version":  107,
-    "name":  "1.6.77",
-    "zip":  "ari-pc.zip",
-    "sha256":  "eac5624773fb84b5eae40e98fd7683aee55851d55496e86156b2244636d1af3f",
-    "lhm_zip":  "ari-lhm.zip",
-    "lhm_sha256":  "9444e9b19482188b4334a0343b1e9cfd01d270ec22b5af66f73ff6a84cbcae56",
-    "notes":  "Neuer Mod \u201eStar Citizen\u201c (Einstellungen \u203a MODS): Sprachbefehle und eine Handelsseite mit Routen, Bester K\u00e4ufer, Waren, L\u00e4den, Items, Schiffen und Mining aus Community-Daten. Preise nennt A.R.I kurz, gro\u00dfe Betr\u00e4ge in Millionen, und fehlende Daten werden nicht erfunden. Der Mod Spiel-Integration 1.2.0 gibt die Star-Citizen-Befehle an den neuen Mod ab. Sparsamere Websuche: Bei \u201eSuche mir \u2026\u201c bekommt die KI nur deinen Auftrag und die Treffer; zu gro\u00dfe Anfragen werden gek\u00fcrzt erneut gesendet. Shop und Seiten \u00f6ffnen: Nach einer Suche \u00f6ffnet \u201eMach mir den Shop auf\u201c die passende Seite, und \u201e\u00d6ffne die Seite von \u2026\u201c sieht die Adresse nach, statt sie zu raten. Gefundene Seiten merkt sich A.R.I. Neu und noch wenig erprobt: eine lokale KI ohne Konto, zum Beispiel mit Ollama oder LM Studio. Lostippen gen\u00fcgt, um in das Befehlsfeld zu schreiben. Bugfixes: Werbeanzeigen z\u00e4hlen nicht mehr als Suchtreffer, zwei Ansagen sprechen nicht mehr gleichzeitig und gro\u00dfe Zahlen werden richtig vorgelesen."
+    "version": 108,
+    "name": "1.6.78",
+    "zip": "ari-pc.zip",
+    "sha256": "8b619b74e599ea934c4c846f0110eed6344ee07ce6ed9f80fc9a11d8df610f76",
+    "lhm_zip": "ari-lhm.zip",
+    "lhm_sha256": "9444e9b19482188b4334a0343b1e9cfd01d270ec22b5af66f73ff6a84cbcae56",
+    "notes": "Star-Citizen-Mod: Neuer Schiffs-Konfigurator (unter WERKZEUGE). Du wählst ein Schiff und tauschst Waffen, Schilde, Kraftwerk, Kühler und Quantum-Antrieb aus; sofort siehst du Schaden pro Sekunde, Schild, Energiebilanz, Kühlung und Quantum-Werte im Vergleich zur Serie, dazu den ungefähren Preis der getauschten Teile. Fehlen Preisdaten, steht das dort, nichts wird geschätzt. Dazu ein Waffenvergleich und die Preistendenz beim Verkauf. Neue Designs: Im Design-Studio gibt es die Gruppe „Saison“ mit Frühling, Ostern, Sommer, Herbst, Halloween, Weihnachten und Silvester. Auswahllisten, Vorschläge und Farbfelder erscheinen jetzt in den Farben deines Designs, und das Umschalten der Design-Kacheln ruckelt nicht mehr. Anti-AFK lässt sich auch per Sprache schalten („Anti AFK“, „Anti-AFK an“, „Anti-AFK aus“). Discord: Eine Meldung verschwindet, sobald du die Unterhaltung in Discord öffnest, und Rollen werden mit Namen vorgelesen. Bugfixes: Das Fenster ruckelt beim Verschieben nicht mehr, die Symbole oben leuchten auch bei schneller Maus, der Text der Einführung bleibt im Sparmodus sichtbar, und A.R.I spricht nie mehr ineinander, sondern immer nacheinander."
 }

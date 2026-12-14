@@ -1,103 +1,107 @@
 {
-    "mods":  [
-                 {
-                     "id":  "discord",
-                     "name":  "Discord",
-                     "description":  "Discord im HUD: Sprachkanal-Kachel, private Nachrichten und Erwähnungen, Stream im Planeten – mit Stream-Fix.",
-                     "version":  "1.1.11",
-                     "icon":  "💬",
-                     "zip":  "discord-1.1.11.zip",
-                     "sha256":  "a98db94a6fc18244f4d77a00e2f7ca9adbc45d329e69e0f9de70f0c0b334f8b3",
-                     "min_core":  77,
-                     "details":  [
-                                     "Neue Kachel „Discord“: zeigt deinen Sprachkanal, den Server und die Leute darin. Wer spricht, bekommt sofort einen grünen Ring; Stumm und Taub sind markiert.",
-                                     "Benachrichtigungen: Nur private Nachrichten (auch Gruppen) und Nachrichten, in denen du erwähnt wirst, landen bei den Benachrichtigungen und werden angesagt. Normale Kanal-Nachrichten werden ignoriert.",
-                                     "Übersetzer: Discord-Nachrichten in anderen Sprachen als Deutsch werden automatisch ins Deutsche übersetzt – in der Benachrichtigung und beim Vorlesen. Nutzt Gemini (wenn ein Schlüssel da ist) oder deinen KI-Anbieter. In den Einstellungen abschaltbar.",
-                                     "Erkennung: Dass du einen Stream schaust, liest A.R.I aus Discords eigenem Protokoll (Ersatz, falls es fehlt: das rote „LIVE“-Schild im Bild). Scrollst du oder verschiebst das HUD, folgt das Fenster der Kachel und blendet sich aus, wenn die Kachel nicht ganz zu sehen ist.",
-                                     "Leistung: Es wird nichts mehr aufgenommen oder gespiegelt – das Pop-out ist Discords eigenes Fenster. Nur alle paar Sekunden prüft A.R.I kurz, ob ein Stream läuft.",
-                                     "Einrichtung: Die Discord-Entwickler-App legt A.R.I auf Wunsch automatisch an. Anmelden und „Autorisieren“ machst du selbst.",
-                                     "Stream in der Hauptkachel: Klickst du in Discord auf „Stream anschauen“, merkt A.R.I das an Discords eigenem Protokoll (ohne Bilderkennung), drückt den „Popout“-Knopf von selbst (gefunden über seinen Namen, nicht über eine Bildschirmstelle), legt das Fenster direkt über die Master-Kachel und holt es einmal nach vorn. Verlässt du den Stream, schließt es sich wieder.",
-                                     "Ein Schalter: In den Einstellungen steuert „Discord automatisch in der Hauptkachel zeigen“ alles (Stream-Pop-out und Planet bei Sprechern). Aus = A.R.I fasst Discord nicht an.",
-                                     "Fürs Spielen: Läuft ein Vollbild-Spiel im Vordergrund (z. B. SnowRunner), lässt das Mod Discord ganz in Ruhe und das HUD schaltet nicht auf den Stream um – es bleibt beim Planeten. Das Pop-out liegt nur direkt über A.R.I, nie über anderen Fenstern. Es werden nur Fenster von Discord.exe benutzt, andere Fenster fasst das Mod nie an.",
-                                     "Pop-out in der Kachel: kein Flackern, Astro nur einmal, Bild sofort da; die Titelleiste ist wieder durchsichtig (das HUD scheint hindurch). Discord-Bilder erscheinen an der Benachrichtigung.",
-                                     "Läuft dein Spiel auf einem anderen Bildschirm als A.R.I, bleibt der Discord-Stream in der Kachel sichtbar - nur ein Vollbild-Spiel auf demselben Monitor blendet ihn aus. Die Titelleiste des Pop-outs ist jetzt wirklich durchsichtig, und der Streifen liegt immer über dem Fenster.",
-                                     "Das automatische Pop-out klickt nicht mehr blind ins Discord-Fenster: Wenn du im Chat schreibst oder auf Leute klickst, bleibt alles, wie es ist - A.R.I drückt nur noch den Pop-out-Knopf, wenn er wirklich zu sehen ist."
-                                 ]
-                 },
-                 {
-                     "id": "spiel-integration",
-                     "name": "Spiel-Integration",
-                     "description": "Spielmodus, Spiel-Erkennung, Spiele-Editor und Anti-AFK; Sprachbefehle für andere Spiele (Star Citizen übernimmt der Mod „Star Citizen“).",
-                     "version": "1.2.0",
-                     "icon": "🎮",
-                     "zip": "spiel-integration-1.2.0.zip",
-                     "sha256": "3feb2abc6f2368564ef884c1ab90677f35a4240f4ed6609ac1fdc7d62113049f",
-                     "min_core": 107,
-                     "details": [
-                         "Spielmodus: A.R.I erkennt von selbst, welches deiner eingerichteten Spiele läuft (z. B. Star Citizen) und zeigt das oben in der Kopfzeile an.",
-                         "Spielbefehle per Sprache: „Fahrwerk ausfahren“, „Waffe wechseln“ … – A.R.I drückt die dafür hinterlegten Tasten oder klickt an die gespeicherten Stellen. Das geht nur im Spielmodus, damit keine Tasten in falsche Fenster gehen.",
-                         "Star Citizen: Sprachbefehle und Routenplanung erledigt der Mod „Star Citizen“; ohne ihn funktionieren sie hier wie bisher (ohne Orts-Korrektur).",
-                         "Spiele-Editor: Unter Einstellungen › SPIELE legst du Spiele, Tasten und Mausklicks selbst an oder änderst sie.",
-                         "Spart Leistung: Läuft ein Spiel, kann A.R.I automatisch auf Sparmodus schalten und sagt keine Benachrichtigungen an.",
-                         "Anti-AFK: A.R.I drückt in zufälligen Abständen eine Taste (Standard: Leertaste, höchstens alle 5 Minuten), damit man nicht wegen Inaktivität rausfliegt. Taste, Maximalzeit und Haltedauer stellst du unter Einstellungen › SPIELE ein, eine Kachel zeigt den Countdown – oder per Sprache („Anti-AFK an“, „Anti-AFK maximal 3 Minuten“)."
-                     ]
-                 },
-                 {
-                     "id": "automationen",
-                     "name": "Automationen",
-                     "description": "Wenn-Dann-Regeln: A.R.I macht von selbst etwas, wenn es Zeit ist oder ein Programm startet oder endet.",
-                     "version": "1.0.0",
-                     "icon": "⚡",
-                     "zip": "automationen-1.0.0.zip",
-                     "sha256": "2fef671afe188d586c0dfbc5f476da185018b8a521613ada831bd327efc5f3cb",
-                     "min_core": 105,
-                     "details": [
-                         "Eigene Regeln: „Wenn Steam startet: Spielmodus an und Lautstärke auf 30 %“ oder „jeden Tag um 22 Uhr leiser“.",
-                         "Ausloeser: Uhrzeit (auch nur bestimmte Wochentage), ein Programm startet, ein Programm endet, A.R.I startet.",
-                         "Aktionen der Reihe nach: Lautstärke, Programme öffnen oder schließen, Spotify, Pause/Play, Webseite öffnen, Spielmodus an/aus, eine Ansage.",
-                         "Per Sprache anlegen: „Ari, wenn ich Steam starte, schalte den Spielmodus an.“ Auflisten und Löschen geht auch per Sprache.",
-                         "Im Editor unter Einstellungen › AUTOMATIONEN: anlegen, ein- und ausschalten, mit TEST ausprobieren, löschen.",
-                         "Sicher: Regeln dürfen nur harmlose Aktionen ausführen (keine Mails senden, keine Dateien löschen)."
-                     ]
-                 },
-                 {
-                     "id": "browser",
-                     "name": "Browser",
-                     "description": "A.R.I bedient dein Chrome: Seiten öffnen und lesen, klicken, tippen, Formulare ausfüllen, übersetzen und sich an deinen Verlauf erinnern.",
-                     "version": "1.0.2",
-                     "icon": "🌐",
-                     "zip": "browser-1.0.2.zip",
-                     "sha256": "7738f062676a5e1727ce3ad36adf342a8cb4660d6750db8492b403bb091e9bea",
-                     "min_core": 106,
-                     "details": [
-                         "A.R.I lädt die kleine Chrome-Erweiterung beim ersten Gebrauch selbst – du musst nichts einstellen.",
-                         "Er arbeitet nur in Tabs, die er selbst geöffnet hat (Tab-Gruppe „A.R.I“) und nie in neuen Fenstern; deinen aktuellen Tab nur, wenn du „auf dieser Seite“ sagst.",
-                         "Ein Rahmen und ein Hinweis in den Farben deines Designs zeigen, wo A.R.I gerade klickt oder tippt.",
-                         "Fremdsprachige Seiten übersetzt er dir ins Deutsche.",
-                         "Verlauf: „Was habe ich gestern gegoogelt?“ – A.R.I liest den Chrome-Verlauf der letzten 90 Tage, aber nur, wenn du es in den Einstellungen erlaubst (nur lokal).",
-                         "Sicherheit: In Passwort- und Zahlungsfelder tippt A.R.I nie; bei Kaufen, Bezahlen, Absenden und Löschen fragt er vorher nach.",
-                         "Zum Ausprobieren gibt es ein Testformular: http://127.0.0.1:5000/browser/testform"
-                     ]
-                 },
-                 {
-                     "id": "star-citizen",
-                     "name": "Star Citizen",
-                     "description": "Star Citizen: Sprachbefehle (Tasten, Mausklicks, Route) und eine Handelsseite mit Routen, Käufern, Waren, Läden, Items, Schiffen und Mining aus Community-Daten.",
-                     "version": "1.9.12",
-                     "icon": "🚀",
-                     "zip": "star-citizen-1.9.12.zip",
-                     "sha256": "7b27b7050d197bca305ce88154b10d58db106bb11e261c8b196f80e4dd3902c5",
-                     "min_core": 107,
-                     "details": [
-                         "Eigene Seite: Der Raketen-Knopf oben erscheint, sobald der Mod aktiviert ist.",
-                         "Handelsrouten mit bis zu fünf Fahrten, Rückweg-Suche und Filtern für Waren, Orte, Fraktionen und Containergröße; dazu Bester Käufer und Unterwegs.",
-                         "Daten: Warentabelle, Läden, Analyse, Item-Finder, Schiffsvergleich, Loadout-Werte und Mining-Raffinerien.",
-                         "Rohstoffe und Waren kannst du auf Deutsch oder Englisch schreiben und sprechen; angezeigt werden beide Namen.",
-                         "Verlässlichkeit: Jeder Preis wird mit dem Durchschnitt verglichen und nach Alter bewertet; verlässliche Preise stehen zuerst.",
-                         "Sprachbefehle: „Fahrwerk ausfahren“ oder „Plane eine Route nach Area18“ – gesendet wird nur, während Star Citizen läuft. Tasten unter „Tasten & Sprache“.",
-                         "Fragen per Sprache: „Beste Handelsroute mit meiner Cutlass“, „Wo verkaufe ich 50 SCU Gold?“, „Was kostet Laranite?“.",
-                         "Daten von UEX Corp und dem Star Citizen Wiki, lokal zwischengespeichert; Preise sind von Spielern gemeldet. Kosten und Dauer beim Raffinieren liefert die Quelle nicht."
-                     ]
-                 }
-             ]
+    "mods": [
+        {
+            "id": "discord",
+            "name": "Discord",
+            "description": "Discord im HUD: Sprachkanal-Kachel, private Nachrichten und Erwähnungen, Stream im Planeten – mit Stream-Fix.",
+            "version": "1.1.12",
+            "icon": "💬",
+            "zip": "discord-1.1.12.zip",
+            "sha256": "f46abc7c4df10b3fe183eed17e77e9c6958372289b6c67bb60c4692af473e8bc",
+            "min_core": 77,
+            "details": [
+                "Neue Kachel „Discord“: zeigt deinen Sprachkanal, den Server und die Leute darin. Wer spricht, bekommt sofort einen grünen Ring; Stumm und Taub sind markiert.",
+                "Benachrichtigungen: Nur private Nachrichten (auch Gruppen) und Nachrichten, in denen du erwähnt wirst, landen bei den Benachrichtigungen und werden angesagt. Normale Kanal-Nachrichten werden ignoriert.",
+                "Übersetzer: Discord-Nachrichten in anderen Sprachen als Deutsch werden automatisch ins Deutsche übersetzt – in der Benachrichtigung und beim Vorlesen. Nutzt Gemini (wenn ein Schlüssel da ist) oder deinen KI-Anbieter. In den Einstellungen abschaltbar.",
+                "Erkennung: Dass du einen Stream schaust, liest A.R.I aus Discords eigenem Protokoll (Ersatz, falls es fehlt: das rote „LIVE“-Schild im Bild). Scrollst du oder verschiebst das HUD, folgt das Fenster der Kachel und blendet sich aus, wenn die Kachel nicht ganz zu sehen ist.",
+                "Leistung: Es wird nichts mehr aufgenommen oder gespiegelt – das Pop-out ist Discords eigenes Fenster. Nur alle paar Sekunden prüft A.R.I kurz, ob ein Stream läuft.",
+                "Einrichtung: Die Discord-Entwickler-App legt A.R.I auf Wunsch automatisch an. Anmelden und „Autorisieren“ machst du selbst.",
+                "Stream in der Hauptkachel: Klickst du in Discord auf „Stream anschauen“, merkt A.R.I das an Discords eigenem Protokoll (ohne Bilderkennung), drückt den „Popout“-Knopf von selbst (gefunden über seinen Namen, nicht über eine Bildschirmstelle), legt das Fenster direkt über die Master-Kachel und holt es einmal nach vorn. Verlässt du den Stream, schließt es sich wieder.",
+                "Ein Schalter: In den Einstellungen steuert „Discord automatisch in der Hauptkachel zeigen“ alles (Stream-Pop-out und Planet bei Sprechern). Aus = A.R.I fasst Discord nicht an.",
+                "Fürs Spielen: Läuft ein Vollbild-Spiel im Vordergrund (z. B. SnowRunner), lässt das Mod Discord ganz in Ruhe und das HUD schaltet nicht auf den Stream um – es bleibt beim Planeten. Das Pop-out liegt nur direkt über A.R.I, nie über anderen Fenstern. Es werden nur Fenster von Discord.exe benutzt, andere Fenster fasst das Mod nie an.",
+                "Pop-out in der Kachel: kein Flackern, Astro nur einmal, Bild sofort da; die Titelleiste ist wieder durchsichtig (das HUD scheint hindurch). Discord-Bilder erscheinen an der Benachrichtigung.",
+                "Läuft dein Spiel auf einem anderen Bildschirm als A.R.I, bleibt der Discord-Stream in der Kachel sichtbar - nur ein Vollbild-Spiel auf demselben Monitor blendet ihn aus. Die Titelleiste des Pop-outs ist jetzt wirklich durchsichtig, und der Streifen liegt immer über dem Fenster.",
+                "Das automatische Pop-out klickt nicht mehr blind ins Discord-Fenster: Wenn du im Chat schreibst oder auf Leute klickst, bleibt alles, wie es ist - A.R.I drückt nur noch den Pop-out-Knopf, wenn er wirklich zu sehen ist.",
+                "Neue Option: Eine Meldung verschwindet, sobald du die Unterhaltung in Discord öffnest (auch am Handy). Rollen werden mit Namen statt mit Zahlen vorgelesen."
+            ]
+        },
+        {
+            "id": "spiel-integration",
+            "name": "Spiel-Integration",
+            "description": "Spielmodus, Spiel-Erkennung, Spiele-Editor und Anti-AFK; Sprachbefehle für andere Spiele (Star Citizen übernimmt der Mod „Star Citizen“).",
+            "version": "1.2.1",
+            "icon": "🎮",
+            "zip": "spiel-integration-1.2.1.zip",
+            "sha256": "5d5a8e33442d7ecf9005594ba6be7c96523d036c7fe5fd274a7ed519f6056ef1",
+            "min_core": 107,
+            "details": [
+                "Spielmodus: A.R.I erkennt von selbst, welches deiner eingerichteten Spiele läuft (z. B. Star Citizen) und zeigt das oben in der Kopfzeile an.",
+                "Spielbefehle per Sprache: „Fahrwerk ausfahren“, „Waffe wechseln“ … – A.R.I drückt die dafür hinterlegten Tasten oder klickt an die gespeicherten Stellen. Das geht nur im Spielmodus, damit keine Tasten in falsche Fenster gehen.",
+                "Star Citizen: Sprachbefehle und Routenplanung erledigt der Mod „Star Citizen“; ohne ihn funktionieren sie hier wie bisher (ohne Orts-Korrektur).",
+                "Spiele-Editor: Unter Einstellungen › SPIELE legst du Spiele, Tasten und Mausklicks selbst an oder änderst sie.",
+                "Spart Leistung: Läuft ein Spiel, kann A.R.I automatisch auf Sparmodus schalten und sagt keine Benachrichtigungen an.",
+                "Anti-AFK: A.R.I drückt in zufälligen Abständen eine Taste (Standard: Leertaste, höchstens alle 5 Minuten), damit man nicht wegen Inaktivität rausfliegt. Taste, Maximalzeit und Haltedauer stellst du unter Einstellungen › SPIELE ein, eine Kachel zeigt den Countdown – oder per Sprache: „Anti AFK“ schaltet um, dazu „Anti-AFK an“, „Anti-AFK aus“ und „Anti-AFK maximal 3 Minuten“."
+            ]
+        },
+        {
+            "id": "automationen",
+            "name": "Automationen",
+            "description": "Wenn-Dann-Regeln: A.R.I macht von selbst etwas, wenn es Zeit ist oder ein Programm startet oder endet.",
+            "version": "1.0.0",
+            "icon": "⚡",
+            "zip": "automationen-1.0.0.zip",
+            "sha256": "2fef671afe188d586c0dfbc5f476da185018b8a521613ada831bd327efc5f3cb",
+            "min_core": 105,
+            "details": [
+                "Eigene Regeln: „Wenn Steam startet: Spielmodus an und Lautstärke auf 30 %“ oder „jeden Tag um 22 Uhr leiser“.",
+                "Ausloeser: Uhrzeit (auch nur bestimmte Wochentage), ein Programm startet, ein Programm endet, A.R.I startet.",
+                "Aktionen der Reihe nach: Lautstärke, Programme öffnen oder schließen, Spotify, Pause/Play, Webseite öffnen, Spielmodus an/aus, eine Ansage.",
+                "Per Sprache anlegen: „Ari, wenn ich Steam starte, schalte den Spielmodus an.“ Auflisten und Löschen geht auch per Sprache.",
+                "Im Editor unter Einstellungen › AUTOMATIONEN: anlegen, ein- und ausschalten, mit TEST ausprobieren, löschen.",
+                "Sicher: Regeln dürfen nur harmlose Aktionen ausführen (keine Mails senden, keine Dateien löschen)."
+            ]
+        },
+        {
+            "id": "browser",
+            "name": "Browser",
+            "description": "A.R.I bedient dein Chrome: Seiten öffnen und lesen, klicken, tippen, Formulare ausfüllen, übersetzen und sich an deinen Verlauf erinnern.",
+            "version": "1.0.2",
+            "icon": "🌐",
+            "zip": "browser-1.0.2.zip",
+            "sha256": "7738f062676a5e1727ce3ad36adf342a8cb4660d6750db8492b403bb091e9bea",
+            "min_core": 106,
+            "details": [
+                "A.R.I lädt die kleine Chrome-Erweiterung beim ersten Gebrauch selbst – du musst nichts einstellen.",
+                "Er arbeitet nur in Tabs, die er selbst geöffnet hat (Tab-Gruppe „A.R.I“) und nie in neuen Fenstern; deinen aktuellen Tab nur, wenn du „auf dieser Seite“ sagst.",
+                "Ein Rahmen und ein Hinweis in den Farben deines Designs zeigen, wo A.R.I gerade klickt oder tippt.",
+                "Fremdsprachige Seiten übersetzt er dir ins Deutsche.",
+                "Verlauf: „Was habe ich gestern gegoogelt?“ – A.R.I liest den Chrome-Verlauf der letzten 90 Tage, aber nur, wenn du es in den Einstellungen erlaubst (nur lokal).",
+                "Sicherheit: In Passwort- und Zahlungsfelder tippt A.R.I nie; bei Kaufen, Bezahlen, Absenden und Löschen fragt er vorher nach.",
+                "Zum Ausprobieren gibt es ein Testformular: http://127.0.0.1:5000/browser/testform"
+            ]
+        },
+        {
+            "id": "star-citizen",
+            "name": "Star Citizen",
+            "description": "Star Citizen: Sprachbefehle (Tasten, Mausklicks, Route) und eine Handelsseite mit Routen, Käufern, Waren, Läden, Items, Schiffen und Mining aus Community-Daten.",
+            "version": "1.9.13",
+            "icon": "🚀",
+            "zip": "star-citizen-1.9.13.zip",
+            "sha256": "bae5683a8a6bea2e1617be16f1cf3b82d0d939376db5fb6d5c57f24547b6a29b",
+            "min_core": 107,
+            "details": [
+                "Eigene Seite: Der Raketen-Knopf oben erscheint, sobald der Mod aktiviert ist.",
+                "Handelsrouten mit bis zu fünf Fahrten, Rückweg-Suche und Filtern für Waren, Orte, Fraktionen und Containergröße; dazu Bester Käufer und Unterwegs.",
+                "Daten: Warentabelle, Läden, Analyse, Item-Finder, Schiffsvergleich, Loadout-Werte und Mining-Raffinerien.",
+                "Waffenvergleich für Schiffs- und Handwaffen; ist eine Waffe nicht zu kaufen, steht dort, welche Mission die Blaupause gibt.",
+                "Rohstoffe und Waren kannst du auf Deutsch oder Englisch schreiben und sprechen; angezeigt werden beide Namen.",
+                "Verlässlichkeit: Jeder Preis wird mit dem Durchschnitt verglichen und nach Alter bewertet; verlässliche Preise stehen zuerst.",
+                "Sprachbefehle: „Fahrwerk ausfahren“ oder „Plane eine Route nach Area18“ – gesendet wird nur, während Star Citizen läuft. Tasten unter „Tasten & Sprache“.",
+                "Fragen per Sprache: „Beste Handelsroute mit meiner Cutlass“, „Wo verkaufe ich 50 SCU Gold?“, „Was kostet Laranite?“.",
+                "Daten von UEX Corp und dem Star Citizen Wiki, lokal zwischengespeichert; Preise sind von Spielern gemeldet. Kosten und Dauer beim Raffinieren liefert die Quelle nicht.",
+                "Schiffs-Konfigurator (unter WERKZEUGE): Schiff wählen und Waffen, Schilde, Kraftwerk, Kühler und Quantum-Antrieb austauschen. Du siehst sofort Schaden pro Sekunde, Schild, Energiebilanz, Kühlung und Quantum-Werte im Vergleich zur Serie, dazu den ungefähren Preis der getauschten Teile. Teile ohne Preisdaten sind markiert, nichts wird geschätzt.",
+                "Preistendenz beim Verkauf: steigt oder fällt der Preis? Nur aus den Durchschnitten von UEX, keine Vorhersage; fehlen sie, steht „keine Daten“."
+            ]
+        }
+    ]
 }
