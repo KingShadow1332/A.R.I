@@ -2,7 +2,7 @@
     "version": 109,
     "name": "1.6.79",
     "zip": "ari-pc.zip",
-    "sha256": "a325f28a138c4d4e709dcd613b88e1342f23980d930f0ad95a6352361e6ab184",
+    "sha256": "d27feb5afc31f7d48a2df31e9c581545e72afde4d50da9b99e4b113ff90ed05a",
     "lhm_zip": "ari-lhm.zip",
     "lhm_sha256": "9444e9b19482188b4334a0343b1e9cfd01d270ec22b5af66f73ff6a84cbcae56",
     "notes": "Einfache Einrichtung: Gmail verbindest du jetzt mit Adresse und App-Passwort (ca. 2 Minuten, kein Google-Cloud-Projekt), den Kalender mit einem geheimen Link (ca. 1 Minute). Spotify braucht keine Einrichtung mehr: Titel, Cover, Play, Pause, Weiter und Lautstärke laufen über die Spotify-App; die Verbindung ist nur noch für „spiel …“ nötig. Discord-Meldungen kommen ohne Einrichtung aus den Windows-Benachrichtigungen; die App-Verbindung ist jetzt eine Erweiterung (Sprachkanal-Anzeige, Rollennamen, Direktlinks). Die automatischen Einrichtungs-Knöpfe, die den Browser selbst steuern, sind weg; die geführten Anleitungen bleiben. Neu: Claude Code als KI-Anbieter (mit deinem Claude-Konto, nur Text). Mit einem zweiten Anbieter macht dieser die Befehle, Claude Code die Fragen. Medienplayer und Sprachsteuerung funktionieren auch für Browser und andere Player. Per Sprache das Design wechseln („mach das Weihnachtsdesign rein“). Weihnachten mit Schnee, Mütze fürs Maskottchen und Schnee an den Ecken; Silvester ohne Konfetti, Herbst und Sommer mit weniger Blättern. Die Mail-Benachrichtigungen blenden Werbung aus, warnen aber weiter bei Ablauf von Servern und Verträgen. Discord: Rollen-Erwähnungen zeigen den Rollennamen, das Pop-out-Fenster ist entfernt. Bugfixes: Die Sprachbalken sinken nach dem Sprechen weich ab, statt sofort zu verschwinden."
